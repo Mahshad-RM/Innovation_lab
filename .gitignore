@@ -1,0 +1,16 @@
+.DS_Store
+__MACOSX/
+__pycache__/
+*.py[cod]
+
+# Local environments
+.env
+.venv/
+venv/
+
+# Editor metadata
+.vscode/
+.idea/
+
+# SolidWorks temporary/lock files
+~$*

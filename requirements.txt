@@ -1,0 +1,6 @@
+PyQt5
+pyserial
+pymodbus
+rich
+numpy
+dynamixel-sdk
